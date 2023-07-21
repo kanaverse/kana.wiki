@@ -46,4 +46,8 @@ Engage the versus mode, where you compare markers between two clusters or two cu
 
 ![image10](https://github.com/kanaverse/kana/assets/399324/0a4b380e-afd4-43b5-9d0a-9af043961b1e)
 
-and many more... Let us know if you have a feature request or notice any insects!
+You can save results to your browser or download the results as a ZIP to continue your analysis.
+
+<img width="349" alt="image" src="https://github.com/kanaverse/kana/assets/399324/9827e36e-e46f-4f6c-b95a-7f4d367b97ad">
+
+and many more...  Let us know if you have a feature request or notice any insects!
