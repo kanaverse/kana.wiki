@@ -1,6 +1,10 @@
 Once you've selected your datasets in the [previous step](https://github.com/kanaverse/kana/wiki/How-to-load-datasets), get ready to customize the analysis steps. While we do choose default parameters for each step, you have the ability to change them at any time and reanalyse datasets.
 
-The specific analysis steps depend on the type of dataset and the parameters chosen in [How to load datasets](https://github.com/kanaverse/kana/wiki/How-to-load-datasets). Whether it's batch correction or multi-modal analysis, we've got you covered!
+The specific analysis steps depend on the type of dataset and the parameters chosen (checkout the disabled sections in the screenshot below). Whether it's batch correction or multi-modal analysis, we've got you covered!
+
+<img width="1008" alt="image" src="https://github.com/kanaverse/kana/assets/399324/c0fb5c05-92e9-439b-820f-e906faaf697f">
+
+
 
 The analysis pipeline follows the standard analysis workflows described in [Orchestrating Single-Cell Analysis](https://bioconductor.org/books/release/OSCA/):
 
